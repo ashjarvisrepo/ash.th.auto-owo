@@ -53,7 +53,7 @@ A Epic OwO Bot Selfbot, which can bypass ban by solving any captcha [ web or ima
 ### How To Use?
 Step1:
 ```
-git clone https://github.com/TheAxes/Advance-Auto-Owo.git
+https://github.com/ashjarvisrepo/ash.th.auto-owo.git
 ```
 
 Step2:

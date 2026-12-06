@@ -58,7 +58,7 @@ https://github.com/ashjarvisrepo/ash.th.auto-owo.git
 
 Step2:
 ```
-cd Advance-Auto-Owo
+cd ash.th..auto-owo-main
 ```
 step3:
 ```
@@ -76,6 +76,6 @@ python main.py
 
 
 ### Donate 
-Ltc: ```xxx```
+**LTC:** ```LVJL3xTbNQpmRmQwzGrEm7QaXLRoPxe7cn```
 
 want another payment method for donating letme know on discord
